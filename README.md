@@ -19,7 +19,7 @@ An end-to-end data analytics project built with **Excel, Power Query, SQL (SQLit
 - `power_bi/` — Power Query M cleaning script, DAX measures library, and Power BI Desktop build guide
 - `excel/retail_sales_executive_summary.xlsx` — Formatted multi-tab Excel workbook with formulas and charts
 
-## Resume-Ready Bullets
+## Bullet Points
 - Cleaned and standardized **52,480** raw transaction rows (producing **51,200** clean records) in Excel and Power Query by removing **1,280** duplicates, unifying 3 date formats, and imputing missing discount values.
 - Wrote SQL queries using joins, CTEs, and window functions (`LAG`, `RANK`, `ROW_NUMBER`) to measure monthly revenue growth, top-performing categories, and repeat-customer trends (**83.8%** repeat order rate).
 - Built an interactive Power BI dashboard with DAX measures and drill-through filters for region, product line, and time period, surfacing the top 3 categories (**Electronics, Home & Kitchen, Apparel**) driving **80.6%** of total revenue.
