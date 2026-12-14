@@ -1,0 +1,50 @@
+// DAX Measures Library — Retail Sales & Revenue Performance Dashboard
+
+Total Revenue = SUM(fact_sales[net_revenue])
+
+Total Profit = SUM(fact_sales[profit])
+
+Profit Margin % = DIVIDE([Total Profit], [Total Revenue], 0)
+
+Total Orders = DISTINCTCOUNT(fact_sales[transaction_id])
+
+Average Order Value = DIVIDE([Total Revenue], [Total Orders], 0)
+
+Total Units Sold = SUM(fact_sales[quantity])
+
+// Time Intelligence
+Revenue PM = CALCULATE([Total Revenue], DATEADD('Calendar'[Date], -1, MONTH))
+
+MoM Revenue Growth % =
+VAR PrevMonth = [Revenue PM]
+RETURN
+IF(NOT ISBLANK(PrevMonth), DIVIDE([Total Revenue] - PrevMonth, PrevMonth, 0))
+
+Revenue PY = CALCULATE([Total Revenue], SAMEPERIODLASTYEAR('Calendar'[Date]))
+
+YoY Revenue Growth % =
+VAR PrevYear = [Revenue PY]
+RETURN
+IF(NOT ISBLANK(PrevYear), DIVIDE([Total Revenue] - PrevYear, PrevYear, 0))
+
+// Category Pareto
+Top 3 Categories Revenue =
+CALCULATE(
+    [Total Revenue],
+    TOPN(3, ALL(dim_products[category]), [Total Revenue], DESC)
+)
+
+Top 3 Categories Share % =
+DIVIDE([Top 3 Categories Revenue], CALCULATE([Total Revenue], ALL(dim_products[category])), 0)
+
+// Repeat Customer Intelligence
+Repeat Customer Orders =
+CALCULATE(
+    [Total Orders],
+    FILTER(
+        VALUES(fact_sales[customer_id]),
+        CALCULATE(COUNTROWS(fact_sales), ALL('Calendar')) > 1
+    )
+)
+
+Repeat Customer Rate % = DIVIDE([Repeat Customer Orders], [Total Orders], 0)

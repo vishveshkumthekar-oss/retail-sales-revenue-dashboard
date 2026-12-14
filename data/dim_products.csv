@@ -1,0 +1,37 @@
+product_id,product_name,category,unit_price,unit_cost
+P101,Wireless Noise-Canceling Headphones,Electronics,189.99,113.37
+P102,4K Ultra HD Smart Monitor,Electronics,349.99,183.05
+P103,Mechanical Gaming Keyboard,Electronics,119.99,66.35
+P104,Portable SSD 1TB,Electronics,109.99,60.14
+P105,Smart Fitness Watch,Electronics,229.99,139.92
+P106,USB-C Docking Station,Electronics,89.99,54.1
+P107,Espresso Coffee Maker,Home & Kitchen,249.99,156.76
+P108,Air Purifier HEPA Pro,Home & Kitchen,179.99,95.47
+P109,Stainless Steel Cookware Set,Home & Kitchen,199.99,114.12
+P110,Digital Air Fryer 6Qt,Home & Kitchen,129.99,68.06
+P111,Cordless Stick Vacuum,Home & Kitchen,279.99,152.94
+P112,Memory Foam Pillow 2-Pack,Home & Kitchen,64.99,37.74
+P113,Waterproof Running Jacket,Apparel,114.99,60.16
+P114,Merino Wool Crewneck Sweater,Apparel,89.99,48.94
+P115,Performance Chino Pants,Apparel,74.99,44.84
+P116,Classic Leather Sneakers,Apparel,129.99,76.1
+P117,Insulated Winter Parka,Apparel,189.99,103.82
+P118,Organic Cotton Polo Shirt,Apparel,44.99,26.58
+P119,Adjustable Dumbbell Set,Sports & Outdoors,159.99,98.73
+P120,2-Person Camping Tent,Sports & Outdoors,139.99,72.9
+P121,Insulated Hiking Backpack,Sports & Outdoors,84.99,52.41
+P122,Carbon Fiber Trekking Poles,Sports & Outdoors,69.99,42.26
+P123,Non-Slip Yoga Mat Pro,Sports & Outdoors,49.99,28.04
+P124,Hydration Insulated Flask,Sports & Outdoors,34.99,18.85
+P125,Ionic Hair Dryer,Beauty & Personal Care,94.99,60.31
+P126,Vitamin C Facial Serum,Beauty & Personal Care,42.99,24.09
+P127,Electric Sonic Toothbrush,Beauty & Personal Care,79.99,42.49
+P128,Botanical Skincare Gift Set,Beauty & Personal Care,68.99,36.68
+P129,Precision Beard Trimmer,Beauty & Personal Care,54.99,34.19
+P130,SPF 50 Mineral Sunscreen,Beauty & Personal Care,28.99,17.18
+P131,Ergonomic Mesh Office Chair,Office Supplies,259.99,160.38
+P132,Standing Desk Converter,Office Supplies,169.99,103.28
+P133,LED Architect Desk Lamp,Office Supplies,49.99,29.21
+P134,Wireless Ergonomic Mouse,Office Supplies,39.99,25.46
+P135,Hardcover Dot-Grid Journal,Office Supplies,19.99,11.3
+P136,Heavy-Duty Paper Shredder,Office Supplies,89.99,52.76
